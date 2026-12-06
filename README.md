@@ -1,1 +1,1 @@
-# dinner-picker-legal
+# parslia-legal
